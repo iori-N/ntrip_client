@@ -1,7 +1,7 @@
 # ntrip_client
 
 NTRIPサーバからRTCM補正データを受信し、ROS2トピックとして配信するパッケージです。
-`ublox_gnss_driver` パッケージと連携して使用することを想定しています。
+ロボットボートでは `lg580p_gnss_driver` と接続します。従来の `ublox_gnss_driver` とも連携できます。
 
 ## 概要
 
